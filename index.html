@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#d9f4d5">
+<title>My Emergency Buddies</title>
+<style>
+  :root { --ink:#284638; --green:#d9f4d5; --card:#fff; }
+  * { box-sizing:border-box; }
+  body {
+    margin:0; min-height:100vh; padding:24px 16px 40px;
+    font-family:system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:linear-gradient(160deg,#e7f8ff 0%,#fff5d9 48%,#ffeaf1 100%);
+  }
+  main { max-width:480px; margin:0 auto; }
+  header {
+    text-align:center; padding:22px 16px 18px; border-radius:28px;
+    background:#d9f4d5; box-shadow:0 8px 24px #365b4018;
+  }
+  .dinos { font-size:42px; letter-spacing:5px; }
+  h1 { margin:8px 0 4px; font-size:clamp(25px,7vw,34px); line-height:1.1; }
+  .subtitle { margin:0; font-weight:650; }
+  .notice {
+    margin:16px 4px; padding:12px 14px; border-radius:16px;
+    background:#fff; color:#6b5540; font-size:13px; text-align:center;
+  }
+  .contact {
+    display:flex; align-items:center; justify-content:space-between; gap:12px;
+    margin:12px 0; padding:16px; border-radius:20px;
+    background:var(--card); box-shadow:0 5px 16px #365b4012;
+  }
+  .contact:nth-of-type(2) { background:#e2f2ff; }
+  .contact:nth-of-type(3) { background:#ffe5ed; }
+  .contact:nth-of-type(4) { background:#fff1ca; }
+  .contact:nth-of-type(5) { background:#eee7ff; }
+  .who { display:flex; align-items:center; gap:12px; min-width:0; }
+  .dino { font-size:30px; }
+  .name { font-weight:850; font-size:19px; }
+  .number { color:#5b6d63; font-size:13px; }
+  .call {
+    display:inline-block; flex:0 0 auto; padding:10px 14px;
+    border-radius:999px; background:#2f8b57; color:white;
+    text-decoration:none; font-weight:800; font-size:13px;
+  }
+  .call[aria-disabled="true"] { background:#8c9b92; cursor:default; }
+  footer { text-align:center; margin-top:20px; font-size:13px; color:#557365; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="dinos" aria-hidden="true">🦕 🦖 🦕</div>
+    <h1>MY EMERGENCY BUDDIES!</h1>
+    <p class="subtitle">Little dino, big safety! 🌈</p>
+  </header>
+
+  <p class="notice">
+    Demo page: these are fictional placeholder numbers, not real emergency contacts.
+    Replace them with verified numbers before sharing or printing the QR code.
+  </p>
+
+  <section class="contact">
+    <div class="who"><span class="dino">🦕</span><div><div class="name">DADDY</div><div class="number">+673 0000000 · Demo only</div></div></div>
+    <a class="call" href="#" aria-disabled="true" onclick="return false">CALL</a>
+  </section>
+  <section class="contact">
+    <div class="who"><span class="dino">🦖</span><div><div class="name">MOMMY</div><div class="number">+673 0000000 · Demo only</div></div></div>
+    <a class="call" href="#" aria-disabled="true" onclick="return false">CALL</a>
+  </section>
+  <section class="contact">
+    <div class="who"><span class="dino">🦕</span><div><div class="name">NANAY</div><div class="number">+673 0000000 · Demo only</div></div></div>
+    <a class="call" href="#" aria-disabled="true" onclick="return false">CALL</a>
+  </section>
+  <section class="contact">
+    <div class="who"><span class="dino">🦖</span><div><div class="name">APAY</div><div class="number">+673 0000000 · Demo only</div></div></div>
+    <a class="call" href="#" aria-disabled="true" onclick="return false">CALL</a>
+  </section>
+
+  <footer>Thank you for helping keep me safe! ❤️</footer>
+</main>
+</body>
+</html>
